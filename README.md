@@ -2,6 +2,8 @@
 
 > 免费 LLM API / 免费额度资源库，带每日探活状态与注册门槛结构化字段（免手机 / 免绑卡）。
 > Free-tier API resources with liveness checks and structured signup-requirement fields.
+>
+> 免费额度到期提醒：Telegram 频道「AI免费额度雷达」[@wzrjjl](https://t.me/wzrjjl)，每天核免费额度与限免到期，写清截止、门槛、绑卡冻结。
 
 ## 定位 / What this is
 
