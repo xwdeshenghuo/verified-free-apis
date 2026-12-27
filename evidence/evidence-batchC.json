@@ -1,0 +1,148 @@
+{
+  "pollinations": {
+    "no_phone": true,
+    "no_card": true,
+    "evidence": [
+      {
+        "url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md",
+        "point": "官方APIDOCS: Classic API 'Free · no signup · rate-limited'，免费请求匿名、按IP限流（图片/文本各45秒1次，文本100次/天）",
+        "field": "no_phone"
+      },
+      {
+        "url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md",
+        "point": "同上：免费匿名层无需注册账号即可调用，超限才返回402或建议用key",
+        "field": "no_card"
+      }
+    ],
+    "note": "匿名免费层免注册故免手机免绑卡；更高额度需注册key/Pollen付费。"
+  },
+  "tavily": {
+    "no_phone": "unknown",
+    "no_card": true,
+    "evidence": [
+      {
+        "url": "https://www.tavily.com/pricing",
+        "point": "官方定价页：Researcher免费计划1000 API credits/月，明确'No credit card required'",
+        "field": "no_card"
+      }
+    ],
+    "note": "官方页未见注册是否需手机的说明，no_phone保持unknown（第三方称邮箱/Google/GitHub登录，未采信）。"
+  },
+  "brave-search-api": {
+    "no_phone": true,
+    "no_card": false,
+    "evidence": [
+      {
+        "url": "https://api-dashboard.search.brave.com/documentation/quickstart",
+        "point": "官方quickstart前置条件仅列有效邮箱+信用卡激活计划；注册步骤为填邮箱/密码并验证邮箱，无手机步骤（据完整步骤推断）",
+        "field": "no_phone"
+      },
+      {
+        "url": "https://brave.com/search/api/",
+        "point": "官方FAQ：只用免费额度也需绑信用卡作反欺诈/身份验证，不扣费",
+        "field": "no_card"
+      }
+    ],
+    "note": "免手机为据官方完整注册步骤的推断；绑卡为官方明示。"
+  },
+  "exa": {
+    "no_phone": "unknown",
+    "no_card": true,
+    "evidence": [
+      {
+        "url": "https://exa.ai/pricing",
+        "point": "官方定价页：Starter免费，$10 credits/月，明确'no payment method required'",
+        "field": "no_card"
+      },
+      {
+        "url": "https://exa.ai/docs/admin/pricing",
+        "point": "官方文档提示：可能被要求加卡做账号验证，但不要求付款（caveat）",
+        "field": "no_card"
+      }
+    ],
+    "note": "免绑卡但官方保留加卡验证可能；注册是否需手机官方未明示，no_phone=unknown。"
+  },
+  "jina-ai": {
+    "no_phone": "unknown",
+    "no_card": "unknown",
+    "evidence": [],
+    "note": "官方站 jina.ai 被抓取工具策略拦截无法打开，site:jina.ai搜索无官方结果；第三方一致称Reader免key 20次/分钟、新key送1000万tokens，但无官方证据不采信，两项保持unknown。"
+  },
+  "阿里云百炼": {
+    "no_phone": "unknown",
+    "no_card": true,
+    "evidence": [
+      {
+        "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+        "point": "官方帮助：首次开通自动发放新人免费额度，无需手动领取或购买任何产品；需实名认证，未实名不发额度；额度用尽转按量付费（可开启用完即停），继续付费需充值",
+        "field": "no_card"
+      }
+    ],
+    "note": "no_card=true为推断：免费额度无需购买/绑卡即可用（国内余额后付费体系）；国内注册是否强制手机官方文档未确证（国际站流程不同），no_phone=unknown。"
+  },
+  "百度千帆": {
+    "no_phone": false,
+    "no_card": "unknown",
+    "evidence": [
+      {
+        "url": "https://cloud.baidu.cn/doc/Agreements/s/Plr0fi68q",
+        "point": "百度AI云官方隐私政策：用手机号创建账号，注册/登录需中国大陆手机号，相关服务需实名",
+        "field": "no_phone"
+      }
+    ],
+    "note": "千帆免费额度官方文档未直接抓到（第三方引述17模型各100万tokens），是否需绑卡无官方证据，no_card=unknown。"
+  },
+  "火山方舟": {
+    "no_phone": "unknown",
+    "no_card": true,
+    "evidence": [
+      {
+        "url": "https://docs.volcengine.com/docs/82379/1399514",
+        "point": "官方文档《免费推理额度》：只需注册火山引擎即获免费试用额度；额度耗尽调用失败，继续使用才需实名+手动开通模型服务；安心体验模式仅消耗赠送额度避免产生费用",
+        "field": "no_card"
+      }
+    ],
+    "note": "no_card=true为推断：注册即得额度、用尽即停、无需预绑支付；注册是否强制手机官方文档未明示，no_phone=unknown。额度数值官方未公布，以控制台为准。"
+  },
+  "腾讯混元": {
+    "no_phone": false,
+    "no_card": true,
+    "evidence": [
+      {
+        "url": "https://cloud.tencent.com/document/product/378/17985",
+        "point": "腾讯云官方注册文档：微信/邮箱/QQ等注册均含绑定手机号步骤（邮箱注册需手机号+验证码）",
+        "field": "no_phone"
+      },
+      {
+        "url": "https://cloud.tencent.com/document/product/1823/130053",
+        "point": "官方TokenHub新人免费体验包文档（2026-12-24更新）：语言模型各100万Tokens免费额度；额度用尽且未开启后付费则服务自动停止，开启后付费才按量计费",
+        "field": "no_card"
+      }
+    ],
+    "note": "no_card=true为推断：免费额度可直接用、后付费为手动开启项；活动期截至2026-12-31，后续以页面为准。"
+  },
+  "stepfun": {
+    "no_phone": false,
+    "no_card": "unknown",
+    "evidence": [
+      {
+        "url": "https://platform.stepfun.com/docs/zh/agreement/userprivacy",
+        "point": "官方隐私政策：首次使用需手机号+验证码建号，不提供手机号可能无法提供服务；邮箱为事后绑定",
+        "field": "no_phone"
+      }
+    ],
+    "note": "官方定价为按量付费，未见通用免费额度或免绑卡明示，no_card=unknown。"
+  },
+  "minimax": {
+    "no_phone": false,
+    "no_card": "unknown",
+    "evidence": [
+      {
+        "url": "https://platform.minimax.cn/protocol/privacy-policy",
+        "point": "官方隐私政策：注册/登录需本人手机号+密码+验证码，手机号为网络实名必需，不提供可能无法提供生成式AI服务",
+        "field": "no_phone"
+      }
+    ],
+    "note": "官方计费从账户余额扣款，未见免绑卡明示，no_card=unknown。"
+  }
+}

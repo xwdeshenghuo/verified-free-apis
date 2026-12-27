@@ -1,0 +1,426 @@
+{
+ "checked_at": "2026-12-27T17:24:13+00:00",
+ "results": {
+  "aion-labs": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 3170,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "cohere": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2136,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "google-gemini": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 7290,
+   "free_keyword_found": false,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "z-ai-zhipu-ai": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1856,
+   "free_keyword_found": false,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "axforge": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 4216,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "cl-d": {
+   "status": "http_error",
+   "http_code": 404,
+   "response_ms": 1621,
+   "free_keyword_found": null,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "cloudflare-workers-ai": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1543,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "gonka-broker": {
+   "status": "http_error",
+   "http_code": 404,
+   "response_ms": 1812,
+   "free_keyword_found": null,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "groq": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1450,
+   "free_keyword_found": false,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "inpherio": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1894,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "kilo-code": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 3662,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "llm7-io": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1956,
+   "free_keyword_found": false,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "modelscope": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 4801,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "nvidia-nim": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 5425,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "openrouter": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1679,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "ovhcloud-ai-endpoints": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 3110,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "runcrate": {
+   "status": "http_error",
+   "http_code": 401,
+   "response_ms": 1757,
+   "free_keyword_found": null,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "siliconflow": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 5070,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "vaaya": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1748,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "mistral-ai": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1751,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "cerebras": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1708,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "sambanova": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1485,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "hugging-face-inference": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1234,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "github-models": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2798,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "pollinations": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1430,
+   "free_keyword_found": false,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "tavily": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 3672,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "brave-search-api": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1886,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "exa": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2063,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "jina-ai": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1631,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "阿里云百炼": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1522,
+   "free_keyword_found": false,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "百度千帆": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2563,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "火山方舟": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 3703,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "腾讯混元": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2746,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "stepfun": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2871,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "minimax": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 5451,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "cloudflare-pages": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1509,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "vercel": {
+   "status": "unreachable",
+   "http_code": null,
+   "response_ms": 12013,
+   "free_keyword_found": null,
+   "error": "URLError",
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "netlify": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 3375,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "render": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2383,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "modal": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1856,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "supabase": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1956,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "neon": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1630,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "upstash": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1925,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "resend": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1786,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "deepgram": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1804,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "assemblyai": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1581,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "fal-ai": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2030,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "replicate": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2337,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "together-ai": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1938,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "fireworks": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1986,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "deepinfra": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1826,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "voyage-ai": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2150,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "pinecone": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1828,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "qdrant-cloud": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1605,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "weaviate-cloud": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1957,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "algolia": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2192,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "meilisearch-cloud": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1562,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "typesense-cloud": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2135,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "firecrawl": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 2240,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  },
+  "browserbase": {
+   "status": "alive",
+   "http_code": 200,
+   "response_ms": 1953,
+   "free_keyword_found": true,
+   "checked_at": "2026-12-27T17:24:13+00:00"
+  }
+ }
+}

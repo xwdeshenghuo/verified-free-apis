@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费资源核验库 | Verified Free API Resources — 探活状态与注册门槛</title>
+<meta name="description" content="Free LLM API and free-tier resources with daily liveness checks, no-phone / no-card signup fields. 免费API资源库：每日探活、免手机免绑卡筛选、最后核验时间。">
+<style>
+:root{--bg:#0b1020;--card:#151b31;--text:#eef1ff;--muted:#9aa6c7;--accent:#6ea8fe;--ok:#3ddc97;--bad:#ff7a7a;--border:#263056}
+@media(prefers-color-scheme:light){:root{--bg:#f6f8ff;--card:#fff;--text:#141a2e;--muted:#5b6a8c;--accent:#2563eb;--ok:#0a9d6c;--bad:#d64545;--border:#dbe3f5}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:28px;margin:4px 0}.sub{color:var(--muted)}
+.filters{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
+.card h3{margin:0 0 6px;font-size:18px}.meta{color:var(--muted);font-size:13px}
+.badge{display:inline-block;border-radius:999px;padding:1px 10px;font-size:12px;border:1px solid var(--border);margin-right:6px}
+.alive{color:var(--ok);border-color:var(--ok)}.down{color:var(--bad);border-color:var(--bad)}
+a{color:var(--accent)}footer{color:var(--muted);font-size:14px;margin-top:40px}
+</style></head><body><div class="wrap">
+<h1>免费资源核验库</h1>
+<p class="sub">Verified Free API Resources — 每条标注探活状态、注册门槛与最后核验时间。未知字段标 unknown，不编造。</p>
+<div class="filters">
+<label><input type="checkbox" id="f-nophone"> 免手机</label>
+<label><input type="checkbox" id="f-nocard"> 免绑卡</label>
+<label><input type="checkbox" id="f-alive"> 仅探活可用</label>
+<span class="meta" id="count"></span>
+</div>
+<div class="grid" id="grid"></div>
+<footer><p>数据来源：awesome-free-llm-apis（CC0-1.0）与各官网，逐条附来源链接。探活只打公开官网页面、遵守 robots、间隔≥2秒。非官方项目，额度以官网为准。</p></footer>
+</div>
+<script>
+let entries=[];
+function badge(e){
+  if(e.retired) return '<span class="badge down">● 已退役</span>';
+  const s=e.probe_status;
+  const cls=s==='alive'?'alive':'down';
+  const label={alive:'● 可用',http_error:'● HTTP错误',unreachable:'● 不可达',blocked_by_robots:'● robots限制',unknown:'● 未核验'}[s]||s;
+  return '<span class="badge '+cls+'">'+label+'</span>';
+}
+function render(){
+  const np=document.getElementById('f-nophone').checked;
+  const nc=document.getElementById('f-nocard').checked;
+  const al=document.getElementById('f-alive').checked;
+  const list=entries.filter(e=>(!np||e.no_phone===true)&&(!nc||e.no_card===true)&&(!al||(e.probe_status==='alive'&&!e.retired)));
+  document.getElementById('count').textContent='显示 '+list.length+' / '+entries.length+' 条';
+  document.getElementById('grid').innerHTML=list.map(e=>
+   '<div class="card"><h3><a href="'+e.site_url+'">'+e.name+'</a></h3>'+badge(e)+
+   '<span class="badge">'+e.category+'</span>'+
+   '<p class="meta">免费额度：'+e.free_quota+'</p>'+
+   '<p class="meta">免手机：'+e.no_phone+' · 免绑卡：'+e.no_card+' · 注册门槛：'+e.signup_requirement+'</p>'+
+    '<p class="meta">最后核验：'+e.last_verified+' · <a href="'+e.source_url+'">来源</a>'+(e.evidence&&e.evidence.length?' · <a href="'+e.evidence[0].url+'">核验证据</a>':'')+'</p></div>').join('')
+   ||'<p class="sub">没有符合筛选的条目（unknown 不算满足条件）。</p>';
+}
+fetch('data.json').then(r=>r.json()).then(d=>{entries=d.entries;render()});
+document.querySelectorAll('.filters input').forEach(i=>i.addEventListener('change',render));
+</script></body></html>

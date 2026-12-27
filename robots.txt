@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xwdeshenghuo.github.io/verified-free-apis/sitemap.xml
