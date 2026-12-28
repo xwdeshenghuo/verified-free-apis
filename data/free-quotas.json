@@ -1,0 +1,546 @@
+{
+ "generated_from": "data.json (verified-free-apis)",
+ "count": 60,
+ "entries": [
+  {
+   "name": "Aion Labs",
+   "quota": "Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.",
+   "conditions": "免手机；需绑卡/验卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Cohere",
+   "quota": "Free \"Trial\" API key, no credit card. 1,000 API calls/month. Non-commercial use only.",
+   "conditions": "免手机；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Google Gemini",
+   "quota": "Free tier, no credit card. Free-tier prompts may be used by Google to improve products. [^1]",
+   "conditions": "免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Z AI (Zhipu AI)",
+   "quota": "Permanent free models, no credit card required. [^12]",
+   "conditions": "需手机/实名；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "AxForge",
+   "quota": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
+   "conditions": "需绑卡/验卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "CLōD",
+   "quota": "Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20]",
+   "conditions": "免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "http_error"
+  },
+  {
+   "name": "Cloudflare Workers AI",
+   "quota": "10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. [^11]",
+   "conditions": "免手机；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Gonka Broker",
+   "quota": "Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models. [^14]",
+   "conditions": "需手机/实名；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "http_error"
+  },
+  {
+   "name": "Groq",
+   "quota": "Free tier, no credit card. Ultra-fast LPU inference. [^2]",
+   "conditions": "免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Inpherio",
+   "quota": "Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible. [^18]",
+   "conditions": "免手机；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Kilo Code",
+   "quota": "Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool. [^5]",
+   "conditions": "免手机；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "LLM7.io",
+   "quota": "API gateway whose `turbo` models answer with no key and no account. LLM7 no longer documents this free access or its limits, so it can end without notice. [^10]",
+   "conditions": "unknown",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "ModelScope",
+   "quota": "Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification. [^6]",
+   "conditions": "需手机/实名；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "NVIDIA NIM",
+   "quota": "Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model. [^15]",
+   "conditions": "免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "OpenRouter",
+   "quota": "17 free models (marked with `:free` suffix). OpenAI SDK-compatible. [^4]",
+   "conditions": "免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "OVHcloud AI Endpoints",
+   "quota": "Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible. [^7]",
+   "conditions": "免手机；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Runcrate",
+   "quota": "Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One allowance per GitHub account at least 30 days old, limited per week (resets every Monday). [^17]",
+   "conditions": "免手机；免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "http_error"
+  },
+  {
+   "name": "SiliconFlow",
+   "quota": "Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid. [^9]",
+   "conditions": "需手机/实名",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Vaaya",
+   "quota": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models, plus 1,000,000 embedding tokens/day. Sign-up needs a GitHub account at least 90 days old. [^19]",
+   "conditions": "免绑卡",
+   "source_url": "https://github.com/mnfst/awesome-free-llm-apis",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Mistral AI",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "需绑卡/验卡",
+   "source_url": "https://mistral.ai/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Cerebras",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "需绑卡/验卡",
+   "source_url": "https://www.cerebras.ai/inference",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "SambaNova",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "免绑卡",
+   "source_url": "https://sambanova.ai/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Hugging Face Inference",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "需绑卡/验卡",
+   "source_url": "https://huggingface.co/docs/inference-providers/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "GitHub Models",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "服务已于2026-07-30退役（官方文档）",
+   "source_url": "https://github.com/marketplace/models",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Pollinations",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "免手机；免绑卡",
+   "source_url": "https://pollinations.ai",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Tavily",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "免绑卡",
+   "source_url": "https://tavily.com/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Brave Search API",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "免手机；需绑卡/验卡",
+   "source_url": "https://brave.com/search/api/",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Exa",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "免绑卡",
+   "source_url": "https://exa.ai/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Jina AI",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "unknown",
+   "source_url": "https://jina.ai/reader",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "阿里云百炼",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "免绑卡",
+   "source_url": "https://help.aliyun.com/zh/model-studio/billing-for-model-studio",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "百度千帆",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "需手机/实名",
+   "source_url": "https://cloud.baidu.com/product/wenxinworkshop",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "火山方舟",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "免绑卡",
+   "source_url": "https://www.volcengine.com/product/ark",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "腾讯混元",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "需手机/实名；免绑卡",
+   "source_url": "https://cloud.tencent.com/product/hunyuan",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "阶跃星辰 StepFun",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "需手机/实名",
+   "source_url": "https://platform.stepfun.com/docs",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "MiniMax",
+   "quota": "unknown（以官网定价/额度页为准，待人工核验）",
+   "conditions": "需手机/实名",
+   "source_url": "https://platform.minimaxi.com/document/Price",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Cloudflare Pages",
+   "quota": "Free计划：500次构建/月、单站至多20,000文件（官方limits文档）",
+   "conditions": "免绑卡",
+   "source_url": "https://developers.cloudflare.com/pages/platform/limits",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Vercel",
+   "quota": "Hobby免费：100GB Fast Data Transfer/月、1M CDN请求/月、1M Function调用/月等，超限封顶不可加购",
+   "conditions": "unknown",
+   "source_url": "https://vercel.com/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "unreachable"
+  },
+  {
+   "name": "Netlify",
+   "quota": "Free $0 forever：300 credits/月硬上限（生产部署15 credits/次），用尽项目暂停",
+   "conditions": "免绑卡",
+   "source_url": "https://www.netlify.com/pricing/",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Render",
+   "quota": "每workspace 750免费实例小时/月；免费Postgres创建30天后过期",
+   "conditions": "免绑卡",
+   "source_url": "https://render.com/docs/free",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Modal",
+   "quota": "Starter $0：$30/月计算额度（GPU/CPU/内存），另有存储与出站额度",
+   "conditions": "需绑卡/验卡",
+   "source_url": "https://modal.com/resources/best-free-llm-apis-open-weight-models",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Supabase",
+   "quota": "Free $0/月：500MB数据库、2个活跃项目、50,000 MAU、5GB出站、1GB文件存储；1周不活跃暂停",
+   "conditions": "免绑卡",
+   "source_url": "https://supabase.com/docs/guides/platform/billing-faq",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Neon",
+   "quota": "Free $0永久：至多100项目，每项目100 CU-hours/月、1GB存储（全账号20GB）、5GB传输/月",
+   "conditions": "免绑卡；可免账号试用（Claimable，72小时内认领）",
+   "source_url": "https://neon.com/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Upstash",
+   "quota": "Redis Free $0：250MB数据、500K命令/月、10GB带宽/月、1个数据库",
+   "conditions": "免手机；免绑卡；可免注册（POST start-redis，3天未认领删除）",
+   "source_url": "https://upstash.com/docs/redis/overall/billing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Resend",
+   "quota": "Free：3,000封/月（100封/天）、1,000联系人",
+   "conditions": "免绑卡",
+   "source_url": "https://resend.com/docs/knowledge-base/what-is-resend-pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Deepgram",
+   "quota": "新账号$200免费额度（不过期，约43,000分钟Nova-3转写）",
+   "conditions": "免绑卡",
+   "source_url": "https://deepgram.com/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "AssemblyAI",
+   "quota": "新账号$50免费额度（STT/TTS等，不过期；LLM Gateway不含）",
+   "conditions": "免绑卡",
+   "source_url": "https://www.assemblyai.com/docs/billing-and-pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "fal.ai",
+   "quota": "部分在线工具免费运行（free runs，免账号试用、下载需免费账号）；API免费额度官方未明示",
+   "conditions": "免手机；免绑卡；工具免账号试用",
+   "source_url": "https://fal.ai/tools/image-upscaler",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Replicate",
+   "quota": "Try for Free合集模型：建号后可免购额度限次运行（次数未公布），超限需绑卡购额度",
+   "conditions": "免绑卡；需注册账号",
+   "source_url": "https://replicate.com/collections/try-for-free",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Together AI",
+   "quota": "unknown（官方未见免费额度明示；按量付费）",
+   "conditions": "免绑卡",
+   "source_url": "https://www.together.ai/lp/model/deepseek-4-1-flash",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Fireworks AI",
+   "quota": "新账号$1免费额度（官方对比文口径）；免费训练层另计",
+   "conditions": "免绑卡",
+   "source_url": "https://fireworks.ai/blog/best-llm-api-providers",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "DeepInfra",
+   "quota": "新账号$1免费额度（官方对比文口径）",
+   "conditions": "unknown",
+   "source_url": "https://deepinfra.com/blog/best-inference-apis-for-ai-agents",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Voyage AI",
+   "quota": "每账号首200M tokens免费（voyage-4系列/多模态/rerank-3等；finance/law为50M）",
+   "conditions": "unknown",
+   "source_url": "https://docs.voyageai.com/docs/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Pinecone",
+   "quota": "Starter免费：2GB存储、2M write units、1M read units/月（AWS us-east-1）",
+   "conditions": "免绑卡",
+   "source_url": "https://www.pinecone.io/pinecone-answers/",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Qdrant Cloud",
+   "quota": "Free Tier永久：单节点0.5vCPU/1GB RAM/4GB磁盘；1周不活跃暂停、4周删除",
+   "conditions": "免手机；需绑卡/验卡；邮箱/Google/GitHub注册，建免费集群须绑卡（不扣费）",
+   "source_url": "https://qdrant.tech/pricing/",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Weaviate Cloud",
+   "quota": "Free永久：1数据库/用户、100,000对象、1GB内存/10GB磁盘、Embeddings 2,000请求/天、Query Agent 1,000请求/月",
+   "conditions": "免绑卡",
+   "source_url": "https://weaviate.io/pricing.html",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Algolia",
+   "quota": "Free Plan：10K搜索请求/月、50K records、5K推荐请求/月、5K crawls/月",
+   "conditions": "免绑卡",
+   "source_url": "https://www.algolia.com/pricing/free-plan",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Meilisearch Cloud",
+   "quota": "Cloud 14天免费试用（之后$20/月起）；开源版自托管永久免费",
+   "conditions": "免绑卡",
+   "source_url": "https://www.meilisearch.com/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Typesense Cloud",
+   "quota": "一次性免费层：首720节点小时+10GB带宽（账号终身一次，不月续）",
+   "conditions": "免手机；免绑卡；可免账号建免费集群（MCP路径，未认领72小时删除）",
+   "source_url": "https://cloud-help.typesense.org/article/how-does-the-free-tier-work",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Firecrawl",
+   "quota": "Free：1,000 credits/月（约1,000页或500次搜索），月刷新不结转；另有免key层（按IP日限）",
+   "conditions": "免手机；免绑卡；可免账号免key（keyless层）",
+   "source_url": "https://www.firecrawl.dev/pricing",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  },
+  {
+   "name": "Browserbase",
+   "quota": "Free $0：1浏览器小时/月、3并发、1,000 Search调用/月",
+   "conditions": "免绑卡",
+   "source_url": "https://docs.browserbase.com/account/billing/plans",
+   "verified_at": "2026-12-27",
+   "expires_at": null,
+   "status": "alive"
+  }
+ ]
+}
