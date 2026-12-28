@@ -70,3 +70,28 @@ Voice 2、Image 2、Web Scraping 2、Email 1、Embedding 1、Search/Reader 1。
 
 非官方项目，与所列厂商无关。免费额度随时可能变更，以官网为准；
 探活「可用」只代表官网页面可达，不保证 API 额度未变。
+
+## 特性 / Features
+
+- 60 条免费资源逐条结构化：免费额度、免手机、免绑卡、注册门槛、探活状态、最后核验时间
+- 每条结论附官方来源证据链接，查不到的字段标 `unknown`，不编造
+- `data.json` 机器可读全量数据，`status.json` 最近一次探活结果
+- `probe.py` 公开探活脚本：遵守 robots.txt、间隔 ≥2 秒、不绕登录、不用密钥
+
+## 快速开始 / Quick Start
+
+直接看数据：打开 `data.json`，按 `no_phone` / `no_card` / `category` 字段筛选。
+
+自己跑探活（Python 3，无第三方依赖）：
+
+```bash
+git clone https://github.com/xwdeshenghuo/verified-free-apis.git
+cd verified-free-apis
+python3 probe.py
+```
+
+探活结果写回 `status.json` 与 `data.json` 的 `probe_status` 字段。
+
+## 许可证 / License
+
+MIT，见 [LICENSE](LICENSE)。种子数据整理自 awesome-free-llm-apis（CC0-1.0）并逐条附官网引用。
